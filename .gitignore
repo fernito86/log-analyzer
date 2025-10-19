@@ -1,0 +1,22 @@
+# Ignore compiled Java classes
+bin/
+*.class
+
+# Ignore IDE/VS Code settings
+.vscode/
+.idea/
+
+# Ignore temporary files
+*.tmp
+*.bak
+*.swp
+
+# Ignore system files (macOS/Windows)
+.DS_Store
+Thumbs.db
+
+# Ignore logs and runtime files
+*.log
+
+# Ignore dependency libraries if any added manually
+lib/
